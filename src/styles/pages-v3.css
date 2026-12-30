@@ -201,3 +201,35 @@
 .detail-price .price-sale{font-size:38px}
 .detail-price p{margin:8px 0;color:#374151}
 .home-price{font-size:20px;margin:14px 0}
+
+.iot-hero{display:none}
+.tet-hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(circle at 88% 6%,rgba(255,213,79,.9) 0 4px,transparent 5px),radial-gradient(circle at 10% 30%,rgba(255,213,79,.75) 0 3px,transparent 4px),radial-gradient(circle at 94% 46%,rgba(255,255,255,.8) 0 3px,transparent 4px),linear-gradient(160deg,#8f0f14,#c81e1e 55%,#ea580c);padding:34px 0 30px}
+.tet-lantern{position:absolute;top:-10px;width:46px;height:60px;background:radial-gradient(ellipse at center,#ff6b4a,#b91c1c 72%);border:2px solid #fbbf24;border-radius:50%;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.tet-lantern:before{content:'';position:absolute;left:50%;top:-18px;width:2px;height:18px;background:#fbbf24}
+.tet-lantern:after{content:'';position:absolute;left:50%;bottom:-16px;width:2px;height:16px;background:#fbbf24;transform:translateX(-50%)}
+.tet-l1{right:34px}.tet-l2{right:118px;transform:scale(.68);top:-6px}
+.tet-blossom{position:absolute;color:#ffd54f;font-size:30px;line-height:1}
+.tet-b1{left:18px;bottom:20px}.tet-b2{right:22px;bottom:74px;font-size:22px}
+.tet-kicker{display:inline-block;background:#fbbf24;color:#7f1d1d;font-weight:900;border-radius:999px;padding:7px 16px;font-size:14px;letter-spacing:.4px}
+.tet-hero h1{font-size:clamp(42px,8vw,72px);line-height:1.08;margin:16px 0 10px;font-weight:900;color:#fff}
+.tet-hero h1 span{color:#fde68a}
+.tet-sub{font-size:clamp(17px,3vw,22px);margin:0 0 22px;color:#fff7ed}
+.tet-stage{display:flex;align-items:center;gap:22px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:24px;padding:20px;max-width:860px;perspective:900px}
+.tet-stage img{width:min(300px,42vw);height:auto;object-fit:contain;transform:rotateY(-14deg) rotateX(5deg) rotate(-5deg);filter:drop-shadow(0 22px 22px rgba(0,0,0,.38))}
+.tet-pname{font-weight:900;font-size:clamp(24px,4vw,34px)}
+.tet-psub{color:#ffedd5;margin:4px 0 10px}
+.tet-hero .price-sale{color:#fde68a;font-size:clamp(30px,5vw,44px)}
+.tet-hero .price-original{color:#fecaca}
+.tet-hero .price-badge{background:#fff;color:#c81e1e}
+.tet-note{font-size:14px;line-height:1.55;color:#fff7ed;margin-top:8px}
+.tet-cta{display:flex;gap:12px;margin-top:20px;max-width:860px}
+.tet-btn{flex:1;text-align:center;border-radius:16px;padding:16px 10px;font-weight:900;font-size:18px;text-decoration:none}
+.tet-zalo{background:#16a34a;color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.24)}
+.tet-call{background:#fff;color:#12368a}
+.tet-cards{padding-top:22px;padding-bottom:6px}
+.tet-card{display:flex;gap:18px;align-items:center;background:#fff;border:1px solid #f3d9a4;border-radius:22px;padding:16px;margin-bottom:14px;text-decoration:none;color:#17233b}
+.tet-card img{width:130px;height:130px;object-fit:contain}
+.tet-card h3{margin:6px 0 4px;font-size:24px}
+.tet-card p{margin:0 0 8px;color:#64748b}
+.tet-tag{display:inline-block;background:#fef3c7;color:#92400e;font-weight:800;border-radius:999px;padding:3px 11px;font-size:13px}
+@media(max-width:640px){.tet-stage{gap:12px;padding:14px}.tet-card img{width:92px;height:92px}.tet-l2{display:none}}
