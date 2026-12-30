@@ -240,3 +240,11 @@
 .contact-dock a svg{width:27px;height:27px}
 .contact-dock a:last-child{background:linear-gradient(135deg,#15803d,#22c55e);border-radius:50%}
 }
+
+@media(max-width:640px){
+.contact-dock{left:14px!important;right:auto!important;bottom:calc(16px + env(safe-area-inset-bottom))!important;display:flex!important;flex-direction:column!important;gap:12px!important;padding:0!important;background:transparent!important;border:none!important;box-shadow:none!important;width:auto!important}
+.contact-dock a{width:58px!important;height:58px!important;min-height:58px!important;max-width:58px!important;border-radius:50%!important;font-size:0!important;line-height:0!important;padding:0!important;display:flex!important;align-items:center!important;justify-content:center!important;box-shadow:0 10px 24px rgba(7,31,72,.32)!important}
+.contact-dock a svg{width:27px!important;height:27px!important;display:block!important}
+.contact-dock a:first-child{background:linear-gradient(135deg,#12368a,#2563eb)!important;color:#fff!important}
+.contact-dock a:last-child{background:linear-gradient(135deg,#15803d,#22c55e)!important;color:#fff!important;border-radius:50%!important}
+}
