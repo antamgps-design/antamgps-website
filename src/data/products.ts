@@ -11,11 +11,14 @@ export type Product = {
   features: { title: string; description: string }[];
   specs: { label: string; value: string }[];
   applications: string[];
+  price: number;
+  salePrice?: number;
+  inStock: boolean;
 };
 
 export const products: Product[] = [
   {
-    slug: 'gs12', name: 'GS12', subtitle: 'Thiết bị định vị GPS 4G thông minh', category: 'GPS có dây', image: '/assets/products/gs12.webp', gallery: ['/assets/products/gs12-features.webp'], badge: 'GPS 4G • IP67',
+    slug: 'gs12', price: 1068000, inStock: false, name: 'GS12', subtitle: 'Thiết bị định vị GPS 4G thông minh', category: 'GPS có dây', image: '/assets/products/gs12.webp', gallery: ['/assets/products/gs12-features.webp'], badge: 'GPS 4G • IP67',
     description: 'Theo dõi phương tiện chính xác, phát hiện ACC, cảnh báo rung và hỗ trợ ngắt nhiên liệu hoặc nguồn điện từ xa.',
     highlights: ['GPS/BDS chính xác ≤ 5 m','Điện áp rộng 9–90V','Chống nước IP67','Pin dự phòng 250mAh'],
     features: [
@@ -30,7 +33,7 @@ export const products: Product[] = [
     applications:['Ô tô cá nhân','Taxi','Xe tải','Xe cho thuê','Doanh nghiệp vận tải','Công ty bảo hiểm']
   },
   {
-    slug: 'h29p', name: 'H29P', subtitle: 'Thiết bị định vị GPS 4G siêu nhỏ', category: 'GPS có dây', image: '/assets/products/h29p-clean.webp', gallery: ['/assets/products/h29p-overview.webp','/assets/products/h29p-specs.webp'], badge: 'Sản phẩm chủ lực',
+    slug: 'h29p', price: 890000, salePrice: 712000, inStock: true, name: 'H29P', subtitle: 'Thiết bị định vị GPS 4G siêu nhỏ', category: 'GPS có dây', image: '/assets/products/h29p-clean.webp', gallery: ['/assets/products/h29p-overview.webp','/assets/products/h29p-specs.webp'], badge: 'Sản phẩm chủ lực',
     description: 'Thiết kế nhỏ gọn, dễ giấu kín, định vị nhanh và phù hợp cho xe máy, xe điện lẫn ô tô.',
     highlights: ['Kết nối 4G ổn định','Điện áp 9–90V','Phát hiện ACC','Hỗ trợ OTA'],
     features:[
@@ -45,7 +48,7 @@ export const products: Product[] = [
     applications:['Xe máy','Xe điện','Ô tô','Gara ô tô','Đại lý xe','Gia đình và doanh nghiệp']
   },
   {
-    slug:'s20', name:'S20', subtitle:'Thiết bị định vị GPS 4G không dây', category:'GPS không dây', image:'/assets/products/s20-clean.webp', gallery:['/assets/products/s20-overview.webp'], badge:'Pin 6000mAh',
+    slug:'s20', price: 1890000, salePrice: 1512000, inStock: true, name:'S20', subtitle:'Thiết bị định vị GPS 4G không dây', category:'GPS không dây', image:'/assets/products/s20-clean.webp', gallery:['/assets/products/s20-overview.webp'], badge:'Pin 6000mAh',
     description:'Không cần đấu điện, lắp đặt nhanh bằng nam châm và phù hợp theo dõi phương tiện hoặc tài sản linh hoạt.',
     highlights:['Pin lớn 6000mAh','Nam châm siêu mạnh','Cảnh báo tháo gỡ','Sạc lại qua USB'],
     features:[
@@ -60,7 +63,7 @@ export const products: Product[] = [
     applications:['Xe máy','Ô tô','Xe tải','Taxi','Hàng hóa','Tài sản cần theo dõi']
   },
   {
-    slug:'ev04', name:'EV04', subtitle:'Thiết bị định vị GPS 4G thế hệ mới', category:'GPS có dây', image:'/assets/products/ev04clean.webp', gallery:['/assets/products/ev04-overview.webp'], badge:'Nhỏ gọn • Chính xác',
+    slug:'ev04', price: 1068000, inStock: false, name:'EV04', subtitle:'Thiết bị định vị GPS 4G thế hệ mới', category:'GPS có dây', image:'/assets/products/ev04clean.webp', gallery:['/assets/products/ev04-overview.webp'], badge:'Nhỏ gọn • Chính xác',
     description:'Thiết bị phổ thông nhỏ gọn, kết nối 4G ổn định và hoạt động với dải điện áp rộng cho nhiều loại phương tiện.',
     highlights:['Độ chính xác ≤ 5 m','Điện áp 9–90V','Pin dự phòng 55mAh','Hỗ trợ OTA'],
     features:[
@@ -77,3 +80,7 @@ export const products: Product[] = [
 ];
 
 export const getProduct = (slug: string) => products.find((item) => item.slug === slug);
+
+export const promo = { label: 'Khuyến mại năm mới chào 2027', discountPercent: 20, limit: 27, renewalFee: 278000 };
+export const formatVnd = (value: number) => `${value.toLocaleString('vi-VN')}đ`;
+export const sortedProducts = [...products].sort((a, b) => Number(b.inStock) - Number(a.inStock));
