@@ -233,3 +233,10 @@
 .tet-card p{margin:0 0 8px;color:#64748b}
 .tet-tag{display:inline-block;background:#fef3c7;color:#92400e;font-weight:800;border-radius:999px;padding:3px 11px;font-size:13px}
 @media(max-width:640px){.tet-stage{gap:12px;padding:14px}.tet-card img{width:92px;height:92px}.tet-l2{display:none}}
+
+@media(max-width:640px){
+.contact-dock{left:14px;right:auto;bottom:calc(16px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:12px;padding:0;background:transparent;border-top:none;box-shadow:none}
+.contact-dock a{width:58px;height:58px;min-height:58px;border-radius:50%;font-size:0;box-shadow:0 10px 24px rgba(7,31,72,.32)}
+.contact-dock a svg{width:27px;height:27px}
+.contact-dock a:last-child{background:linear-gradient(135deg,#15803d,#22c55e);border-radius:50%}
+}
