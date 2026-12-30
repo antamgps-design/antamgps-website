@@ -1,7 +1,10 @@
 ---
+import { formatVnd, promo } from '../data/products';
 const { product } = Astro.props;
 ---
 <article class="card product-card"><a href={`/san-pham/${product.slug}/`} aria-label={`Xem chi tiết ${product.name}`}>
   <div class="product-media"><span class="badge">{product.badge}</span><img src={product.image} alt={`${product.name} - ${product.subtitle}`} loading="lazy" decoding="async"/></div>
-  <div class="product-body"><h3>{product.name}</h3><div class="subtitle">{product.subtitle}</div><p>{product.description}</p><span class="text-link">Xem chi tiết →</span></div>
+  <div class="product-body"><h3>{product.name}</h3><div class="subtitle">{product.subtitle}</div><p>{product.description}</p>
+  {product.inStock && product.salePrice ? <div class="price-block"><span class="price-sale">{formatVnd(product.salePrice)}</span><span class="price-original">{formatVnd(product.price)}</span><span class="price-badge">-{promo.discountPercent}%</span><small>{promo.label} · {promo.limit} khách đầu tiên · đặt qua Zalo</small></div> : <div class="price-block"><span class="price-sale">{formatVnd(product.price)}</span><small class="stock-out">Tạm hết hàng</small></div>}
+  <span class="text-link">{product.inStock ? 'Xem chi tiết & đặt hàng →' : 'Xem chi tiết →'}</span></div>
 </a></article>
